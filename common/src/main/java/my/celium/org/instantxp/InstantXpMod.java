@@ -28,7 +28,7 @@ public final class InstantXpMod {
     /** Messages in each player's language (assets/instantxp/lang). */
     public static final ModLang LANG = ModLang.of("instantxp", InstantXpMod.class);
 
-    public static final ModMetadata META = ModMetadata.builder(ID, "InstantXP", "1.5.1")
+    public static final ModMetadata META = ModMetadata.builder(ID, "InstantXP", "1.5.2")
             .author("MyCelium")
             .website("https://www.curseforge.com/minecraft/mc-mods/instant-xp-pickup")
             .updateUrl("https://wiki.mycelium-gg.org/updates/instantxp.json")
