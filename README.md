@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/060898cb8412/docs/img/banners/header.svg" alt="InstantXP" width="100%">
-</p>
+![InstantXP](docs/img/page/title.png)
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/instant-xp-pickup"><img src="https://img.shields.io/curseforge/dt/1726939?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
@@ -13,44 +11,73 @@
   <a href="https://github.com/MyCelium-GG/Instant-XP/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MyCelium-GG/Instant-XP?style=flat-square&color=F2C14E" alt="License"></a>
 </p>
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/8af308e5bb70/docs/img/banners/mycel-required.svg" alt="Mycel is required: this mod needs the Mycel library to run. Install Mycel next to it, for the same Minecraft version and loader. Download it from CurseForge." width="100%"></a>
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/instantxp/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
 
-![About the mod](https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/060898cb8412/docs/img/banners/about-the-mod.svg)
+![Before: a field full of XP orbs. After: the same field, empty](docs/img/page/before-after.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/060898cb8412/docs/img/banners/about.svg" alt="Never walk over XP orbs again. Every server tick, orbs within a few blocks of you are picked up instantly, as if you had stepped on them. Bottle your XP with an empty glass bottle and get exactly that amount back later. Server side, no keybinds." width="100%">
+![What it does](docs/img/page/h-what-it-does.png)
 
-![The hotbar: Bottle o' Enchanting (50 XP) selected, three bottles stacked, level 28](https://wiki.mycelium-gg.org/instantxp/img/xp-bottles.png?v=120)
+After a big fight or at a mob farm, XP orbs lie everywhere and slowly float after you. With InstantXP you get them right away. Every orb within 8 blocks is picked up as if you had walked over it.
 
-![Behavior](https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/060898cb8412/docs/img/banners/behavior.svg)
+Mending still repairs your gear, and the sounds and statistics work as usual. A small **+XP** above your hotbar shows how much you just got.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/060898cb8412/docs/img/banners/behavior-box.svg" alt="Instant pickup: Each server tick, every XP orb inside radius blocks of a player is collected. Vanilla path: Collection goes through vanilla's own pickup, so Mending repairs, pickup sounds, statistics and the orb-take animation all work as usual. No waiting: Vanilla's two-tick pacing between orbs is bypassed, so huge piles from farms are absorbed in a single tick. Who collects: Dead, removed and sp" width="100%">
+![+75 XP shown above the hotbar](docs/img/page/xp-counter.png)
 
-![Before: a field full of XP orbs. After: the same field, empty](https://wiki.mycelium-gg.org/instantxp/img/before-after.jpg)
+![Put your XP in a bottle](docs/img/page/h-put-your-xp-in-a-bottle.png)
 
-![Bottle your XP](https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/060898cb8412/docs/img/banners/bottle-your-xp.svg)
+Sneak and use an empty glass bottle to store 50 XP in a Bottle o' Enchanting. Throw it later and you get exactly that much back. Save your levels before a dangerous trip, or give some to a friend.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/060898cb8412/docs/img/banners/bottle-your-xp-box.svg" alt="Fill: Sneak and use an empty glass bottle (not at water). 50 XP of yours goes into a Bottle o' Enchanting named with the exact amount, for example Bottle o' Enchanting (50 XP). With less XP, the bottle takes what you have. Throw: It gives back exactly that XP, not vanilla's random 3 to 11, and instant pickup collects it straight away. Stacks: Bottles with the same amount stack. Change the amount w" width="100%">
+![The hotbar with three Bottles o' Enchanting that hold 50 XP each](docs/img/page/xp-bottles.png)
 
-![XP counter](https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/ae92ecd4e5b1/docs/img/banners/xp-counter.svg)
+![Dying hurts less](docs/img/page/h-dying-hurts-less.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/ae92ecd4e5b1/docs/img/banners/xp-counter-box.svg" alt="While you pick up XP, the amount you just got shows above the hotbar: +75 XP. Quick pickups add up into one number. Players without the mod see it too." width="100%">
+When you die in vanilla, most of your XP is gone. Here, half of it waits in a bottle where you died. Pick it up and throw it to get it back.
 
-![+75 XP shown above the hotbar](https://wiki.mycelium-gg.org/instantxp/img/xp-counter.png)
+![Change how it works](docs/img/page/h-change-how-it-works.png)
 
-![Death bottle](https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/ae92ecd4e5b1/docs/img/banners/death-bottle.svg)
+The pickup distance goes from 1 to 64 blocks. How much fits in a bottle and how much you keep when you die are settings too.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/ae92ecd4e5b1/docs/img/banners/death-bottle-box.svg" alt="Vanilla throws away almost all your XP when you die. With InstantXP, half of your XP goes into a Bottle o' Enchanting that drops where you fell; throw it to get exactly that back. Never worse than vanilla. deathBottle and deathBottlePercent (default 50). Nothing changes with keepInventory." width="100%">
+![How to install](docs/img/page/h-how-to-install.png)
 
-![Anonymous stats](https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/060898cb8412/docs/img/banners/anonymous-stats.svg)
+Put InstantXP and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. On a server, only the server needs it. In singleplayer, put it into your own game.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/060898cb8412/docs/img/banners/anonymous-stats-box.svg" alt="Instant XP sends anonymous stats (how many XP orbs get collected, the radius, bottles filled and thrown, and errors in its own code) to its FastStats project through Mycel. It follows Mycel's choice exactly: the one-time screen in your own game, shareStats and shareErrors in config/mycel.json on servers." width="100%">
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
 
-![Configuration](https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/060898cb8412/docs/img/banners/configuration.svg)
+![Settings](docs/img/page/h-settings.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/ae92ecd4e5b1/docs/img/banners/configuration-table.svg" alt="Configuration table: enabled, true, Instant pickup on or off; radius, 8, Collection radius in blocks (1 to 64); xpBottles, true, Bottle your XP with an empty glass bottle; bottleXp, 50, XP per bottle (1 to 1000); xpCounter, true, Show +XP above the hotbar; deathBottle, true, Dying leaves part of your XP in a bottle; deathBottlePercent, 50, Share of your XP in the death bottle" width="100%">
+The settings are in `config/instantxp.json`. You can also change them in game: from the mod list, on Fabric with Mod Menu, or with `/mycel set instantxp`.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/060898cb8412/docs/img/banners/configuration-box.svg" alt="Reload live with /mycel reload instantxp. A config screen is available from the mod list on Forge and NeoForge." width="100%">
+| Key | Default | What it does |
+| --- | --- | --- |
+| `enabled` | `true` | Master switch. Set it to `false` and the mod does nothing at all until you flip it back. |
+| `radius` | `8` | Collection radius in blocks around each player. Anything from 1 to 64. Smaller feels closer to vanilla, larger turns you into a walking XP vacuum. |
+| `xpBottles` | `true` | Sneak and use an empty glass bottle to bottle your XP. |
+| `bottleXp` | `50` | XP points that go into one bottle, from 1 to 1000. Players with less XP fill a bottle with what they have. |
+| `xpCounter` | `true` | Show the XP you just picked up above the hotbar. |
+| `deathBottle` | `true` | When you die, part of your XP is left in a Bottle o' Enchanting instead of a few orbs. |
+| `deathBottlePercent` | `50` | How much of your XP goes into the death bottle, from 1 to 100 percent. |
 
-![Install](https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/060898cb8412/docs/img/banners/install.svg)
+![Anonymous stats](docs/img/page/h-anonymous-stats.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Instant-XP/main/docs/img/banners/install-box.svg" alt="Server side: install it on the server, or in your own game for singleplayer. Requires Mycel. Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it), Java 25. On Fabric you also need Fabric API. Without Mycel the game still starts: the mod stays off and tells joining players." width="100%">
+InstantXP can send anonymous stats and errors in its own code. In your own game a screen asks you first, and nothing is sent before you agree. On servers it is on unless the owner sets `shareStats` and `shareErrors` to `false` in `config/mycel.json`. Nothing is sent on the very first start. [What is sent](https://wiki.mycelium-gg.org/privacy#stats-instantxp)
+
+Every detail is on the wiki.
+
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/instantxp/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
+
+![More from MyCelium](docs/img/page/h-more-from-mycelium.png)
+
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/anvil-cost-calculator"><img src="docs/img/page/b-anvil-cost-calculator.png" alt="Anvil Cost Calculator" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/auto-block-refiller"><img src="docs/img/page/b-autoblockrefiller.png" alt="AutoBlockRefiller" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/better-librarians"><img src="docs/img/page/b-better-librarians.png" alt="Better Librarians" height="45"></a>
+</p>
